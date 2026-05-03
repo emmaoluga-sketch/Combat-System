@@ -1,0 +1,54 @@
+{
+    "name": "Secure-Cast",
+    
+    "tree": {
+      "$className": "DataModel",
+  
+      "ReplicatedStorage": {
+        "$className": "ReplicatedStorage",
+  
+        "SecureCast": {
+          "$path": "src"
+        },
+  
+        "Events": {
+          "$path": "example/shared/Events"
+        }
+      },
+  
+      "ServerScriptService": {
+        "Server": {
+          "$path": "example/server"
+        }
+      },
+  
+      "StarterPlayer": {
+        "StarterPlayerScripts": {
+          "Client": {
+            "$path": "example/client"
+          }
+        }
+      },
+  
+      "Workspace": {
+        "$properties": {
+          "FilteringEnabled": true
+        },
+
+        "Map": {
+          "$className": "Folder"
+        },
+
+        "Visuals": {
+          "$className": "Folder",
+          "Draw": {
+            "$className": "Folder"
+          }
+        },
+
+        "Characters": {
+          "$className": "Folder"
+        }
+      }
+    }
+  }
